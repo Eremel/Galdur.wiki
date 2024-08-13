@@ -19,6 +19,6 @@ Galdur offers customisation out of the box. If you have any additional config op
 ![image](https://github.com/user-attachments/assets/f4e41454-a7fb-4a4d-8b9c-4c4854e7b214)
 
 ## API
-Galdur supports other mods adding pages to it's process. You can read more about how to do this on *wiki link here*
+Galdur supports other mods adding pages to it's process. You can read more about how to do this on [this page](https://github.com/Eremel/Galdur/wiki/Galdur-API).
 
 ![image](https://github.com/user-attachments/assets/ca351dcd-1aee-4784-b743-470190bd3421)
