@@ -12,7 +12,8 @@ args = {
   description = 'function to return UIElement',
   pre_start = 'function to run before game is started',
   post_start = 'function to run after game is started',
-  confirm = 'function to run on page confirm'
+  confirm = 'function to run on page confirm',
+  quick_start_text = 'function that returns the text to add to the tooltip'
 }
 ```
 The `name` and `description` arguments are **required**.
@@ -31,6 +32,10 @@ You can include the Galdur deck preview and chip tower in your page by using the
 `Galdur.display_chip_tower()` - use this in your UIElement to display the chip tower
 
 If you need to access the selected deck and stake, you can use `Galdur.run_setup.choices.deck` or `Galdur.run_setup.choices.stake` respectively. If you need to pass any variables to `Game:start_run` function, you can either use global variables, or add them to `Galdur.run_setup.choices`.
+
+*Cryptid Compat*
+
+If your page displays card objects, you can add `galdur_selector = true` to the card config to make sure Cryptid does not force it's shaders to apply to your objects.
 
 ##
 ### Help
